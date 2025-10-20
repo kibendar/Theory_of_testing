@@ -1,3 +1,9 @@
+---
+id: SDLC
+aliases: []
+tags: []
+---
+
 Software Development Life Cycle (SDLC) - жизненный цикл разработки ПО.
 
 Он складывается с таких этапов:
@@ -11,4 +17,3 @@ Software Development Life Cycle (SDLC) - жизненный цикл разра�
 7. **Эксплуатация и поддержка**
 
 ![[Pasted image 20250604144620.png]]
-

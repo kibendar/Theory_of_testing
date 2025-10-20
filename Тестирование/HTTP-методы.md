@@ -1,3 +1,9 @@
+---
+id: HTTP-методы
+aliases: []
+tags: []
+---
+
 ![[Pasted image 20250605123254.png]]
 
 ---
